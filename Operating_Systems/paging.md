@@ -25,15 +25,15 @@ Paging isn't a standalone topic. Three other OS ideas lean on it. Keep these in 
 
 ---
 
-#Section 0: Questions
+# Section 0: Questions
 
 - Why introduce virtual memeory?
 - Who manages the region bw heap and stack, and used for what?A
 - For address translation, what does the HW do vs what is in the SW? 
 - Why herirachial tables?
 - Whta does paging aloen ( meaning without demand paging) solve? what problem does it solve?
--
-
+- Two different processes can have the same virtual addresses, the MMU has no idea about the processes, how do i ensure processes don't interfere w each otehr? how do i transalte both virtual addresses differently?
+    - what about the TLB entry here?
 
 
 
