@@ -1,7 +1,15 @@
 # Ode to Computer Systems
 
 ## Why am i interested in computer systems research?
+I never fancied programming in the beginning. Things got in the way.
 
+While using stdio.h, I wondered where it resides, when it is loaded into memory, and what part of the code would load it. I was also uncomfortable using auto in C++: how do you figure out the type, and how does it work?
+
+Then came operating systems, where things started to make sense with demand paging, linking and loading. Programming had a lot of abstraction by the time it reached the hardware, so reasoning only about Big-O and the like didn't sit well with me either.
+
+Then came architecture, and now I have a better idea of how things really run. Finally came compilers, whose job, I figured, was to understand what a program does and write a more "optimised" version. Then I realised it doesn't always guarantee correctness, and the optimisation isn't always globally optimised which i thought was interesting.
+
+So I realised that what I really desired was to understand how systems interact and work together. That's why I'm here now, learning formal methods. Throughout this, I've tried to work with ideas from first principles and uncover them myself. So systems research is where I'm the best fit.
 
 ## Directories / Topics Covered
 - Pointers and C 
