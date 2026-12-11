@@ -1,6 +1,6 @@
 # Exploring Compilers and Formal Methods space
 
-
+Status: Working on fundamental/foundation of Formal Methods
 ## The compiler layout
 
 Consists of the 
@@ -20,11 +20,6 @@ A begineer's way of keeping an idea of sorts
 - operational 
 - denotational
 - axiomatic
-
-
-
-
-
 
 Some words i keep hearing
 - hoare logic, seperation logic
